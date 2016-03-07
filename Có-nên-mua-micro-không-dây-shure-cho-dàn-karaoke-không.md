@@ -1,0 +1,13 @@
+Có nên mua micro không dây Shure hay không?
+Bạn đang muốn mua micro không dây? Bạn đang thắc mắc không có nên mua [micro không dây shure](http://loathongbao.com/micro-khong-day-shure/) hay không? Mua micro không dây shure ở đâu uy tín nhất.  Hiện nay, trên thị trường có rất nhiều sản phẩm micro không dây shure làm cho người dùng không biết lựa chọn sản phẩm nào phù hợp với mình.
+Câu hỏi của bạn Hoàng Nam:
+Hoàng Nam : Em chào các chuyên gia của loathongbao, Hiện tại em đang muốn mua micro không dây shure để hát karaoke với mức giá khoảng 3 triệu. Em không biết nên mua loại micro không dây nào phù hợp, nhờ các chuyên gia tư vấn giúp em?
+Trả lời :
+Hiện tại trên thị trường có rất nhiều sản phẩm micro không dây shure, loathongbao sẽ giới thiệu cho bạn một vài sản phẩm với những ưu điểm riêng biệt để bạn lựa chọn
+- [micro không dây shure UGX8](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-ugx8-chat-luong-cao-gia-tot.html) : không khác nhiều lắm so với micro UGX9, chỉ khác nhau nhiều về kiểu dáng, mẫu mã và màu sắc tính năng sản phẩm gần như tương tự. Tiếng dầy, dùng cho dàn âm thanh gia đình và sân khấu hát với nhau
+- Micro không dây Shure U4D : đây thuộc dòng Micro không dây cao cấp, sở hữu nhiều tính năng vượt trội cho tiếng hát trong trẻo, và tiếng bass dày, cộng thêm hút âm thanh cực tốt, khả năng lọc nhiễu và chống hú tối đa. Đặc biệt Shure U4D có thể thay đổi tần số, đồng bộ sóng bằng hồng ngoại nhanh chóng tiện lợi. Có chức năng lock bảo vệ các chương trình đã mặc định đảm bảo sự an toàn tuyệt đối cho các chương trình…
+- [micro không dây shure UGX9](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-ugx9-nhap-khau-chinh-hang-tai-my-gia-tot.html) : Đầu của micro được thiết kế chuyên dụng cho Karaoke và Vocal. Đáp ứng được các tiêu chuẩn cao về chất lượng âm thanh và nhu cầu đòi hỏi của khách hàng về sản phẩm micro chuyên nghiệp khi sử dụng trong dàn karaoke gia đình. Sản phẩm dễ sử dụng và không kén chọn dàn âm thanh. Khả năng giảm hú của hệ thống âm thanh rất tốt. Phủ sóng được xa cách khoảng trên 100m. Chuyên dùng cho Dàn Karaoke chuyên nghiệp, hội trường, các sân khấu lớn…
+Mọi thông tin chi tiết về micro không dây shure, Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
+LOA THÔNG BÁO
+Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội (Ngay ngã tư Khuất Duy Tiến - Nguyễn Trãi)
+Điện thoại : 0932 918 555 - 04 625 98 365
