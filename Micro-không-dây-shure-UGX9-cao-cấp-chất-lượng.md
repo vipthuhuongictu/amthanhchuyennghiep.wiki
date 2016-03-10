@@ -9,7 +9,7 @@ Lên đến 12 hệ thống tương thích
 One touch QuickScan đặt tần số mở tốt nhất
 1/4 "và kết quả đầu ra âm thanh XLR
 Hai chỉ báo tình trạng âm thanh màu LED
->>> Xem thêm sản phẩm: [micro không dây shure UR800](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-ur800-kien-tao-chat-luong-am-thanh.html)
+Xem thêm sản phẩm: [micro không dây shure UR800](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-ur800-kien-tao-chat-luong-am-thanh.html)
 Thông số kỹ thuật của micro không dây shure UGX9:
 Quyền lực và tình trạng Pin đèn LED
 kiểm soát được điều chỉnh
