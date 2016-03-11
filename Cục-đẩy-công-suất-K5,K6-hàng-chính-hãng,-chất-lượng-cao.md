@@ -4,7 +4,7 @@ Một trong những tính năng hàng đầu trên SLA-2 là công nghệ SmartF
 
 
 Với mức đã xuất sắc về chất lượng âm thanh, mạch được thiết kế lại các SLA-2 kết hợp với cùng một giao diện người dùng đơn giản một cách nhanh chóng và chính xác gói punch điện bổ sung mà bạn cần. Họ cũng đã có một tấm mặt bằng chứng giả mạo để lắp đặt cố định của bạn. Đó là danh sách dài các tính năng hữu ích đo lên đến một giá trị đáng kinh ngạc. SLA-2 là hoàn hảo cho chuyên nghiệp, dự án và các hãng phim nhà.
->>> [cục đẩy công suất k6](http://loathongbao.com/cuc-day-cong-suat/cuc-day-cong-suat-k6-suc-manh-cho-am-thanh.html)
+[cục đẩy công suất k6](http://loathongbao.com/cuc-day-cong-suat/cuc-day-cong-suat-k6-suc-manh-cho-am-thanh.html)
 Thông số kỹ thuật của cục đẩy công suất CA20:
 - 8 Ohm Stereo - 1000 W
 - 4 Ohm Stereo - 1800 W
@@ -18,7 +18,7 @@ Thông số kỹ thuật của cục đẩy công suất CA20:
 - Trọng lượng:   40 kg
 - Có rơle bảo vệ khi quá tải hoặc chạm dây.
 - Hệ thống quạt gió làm mát thông minh điều chỉnh tốc độ quay.
->>> [cục đẩy công suất k6 plus](http://loathongbao.com/cuc-day-cong-suat/cuc-day-cong-suat-k6-plus-chinh-hang-chat-luong-chuan-am-thanh-manh-me.html)
+[cục đẩy công suất k6 plus](http://loathongbao.com/cuc-day-cong-suat/cuc-day-cong-suat-k6-plus-chinh-hang-chat-luong-chuan-am-thanh-manh-me.html)
 Mọi thông tin chi tiết về cục đẩy công suất, Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
 LOA THÔNG BÁO
 Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội (Ngay ngã tư Khuất Duy Tiến - Nguyễn Trãi)
