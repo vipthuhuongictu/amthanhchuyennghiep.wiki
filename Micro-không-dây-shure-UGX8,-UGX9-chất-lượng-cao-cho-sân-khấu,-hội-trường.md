@@ -11,7 +11,7 @@ sốc khí nén gắn kết hệ thống tiên tiến để giảm thiểu lây 
 Tối thiểu thực hiện bằng cách thay đổi trở kháng tải
 chất lượng và độ tin cậy huyền thoại Shure
 
->>> [micro không dây shure U820](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-u820-model-micro-khong-day-dang-cap.html)
+Xem thêm: [micro không dây shure U820](http://loathongbao.com/micro-khong-day-shure/micro-khong-day-shure-u820-model-micro-khong-day-dang-cap.html)
 
 Thông số kỹ thuật của micro không dây shure UGX9:
 
