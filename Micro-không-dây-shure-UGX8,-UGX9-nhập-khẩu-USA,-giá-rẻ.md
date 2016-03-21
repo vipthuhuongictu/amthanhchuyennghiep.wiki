@@ -8,6 +8,9 @@ Shure mang lại sự tự tin không dây với âm thanh huyền thoại từ 
 Mọi thông tin chi tiết về micro không dây shure , Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
 
 LOA THÔNG BÁO
+
 Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội
+
 Điện thoại : 0932 918 555 - 04 625 98 365
+
 Xem thêm: [cục đẩy công suất](http://loathongbao.com/cuc-day-cong-suat/)
