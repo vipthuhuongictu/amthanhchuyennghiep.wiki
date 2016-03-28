@@ -1,5 +1,5 @@
 [micro không dây shure UGX8 II](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ugx8-ii-gia-thanh-re-bat-am-tot), UGX9 II là hệ thống không dây kết hợp âm thanh chất lượng chuyên nghiệp với thiết lập đơn giản và giao diện trực quan, cho hiệu suất âm thanh huyền thoại phải ra khỏi hộp. Chính xác được xây dựng và có sẵn trong một loạt các thiết bị cầm tay, micro dây chuyền, dụng cụ và tai nghe cấu hình, đó là cách tiếp cận nhất để sở hữu sân khấu.
->>> [micro không dây shure UR800](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ur800-hang-quoc-te-gia-tot)
+[micro không dây shure UR800](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ur800-hang-quoc-te-gia-tot)
 Tính năng của micro không dây shure UGX8 II :
 - Lên đến 12 hệ thống tương thích cho mỗi tần số băng tần (tùy khu vực)
 - One-touch QuickScan tần số lựa chọn nhanh chóng định vị các mở tốt nhất tần số (trong trường hợp can thiệp)
