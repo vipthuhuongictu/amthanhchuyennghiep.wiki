@@ -23,6 +23,9 @@ Thông số kỹ thuật cơ bản của [micro không dây shure UGX9 II](http:
 - Pin, Endurance: 2AA: 14 h
 - Ứng dụng: Karaoke, các sân khấu lớn ngoài trời, các buổi biểu diễn văn nghệ, các sự kiện
 Mọi thông tin chi tiết về [micro không dây shure UR12D](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ur12d-cong-nghe-am-thanh-han-quoc), UGX8 II, UGX9 II, Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
+
 LOA NHẬP KHẨU
+
 Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội
+
 Điện thoại : 0932 918 555 - 04 625 98 365
