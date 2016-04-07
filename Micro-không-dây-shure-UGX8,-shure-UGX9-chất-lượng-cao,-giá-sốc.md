@@ -7,7 +7,9 @@ Tính năng của micro không dây shure UGX9:
 - Tương thích với tất cả các Micro AKG
 - Chỉ báo pin thấp
 - Nhỏ nhất và nhẹ nhất , di chuyển dễ nhất
+
 >>> [**micro không dây shure UR800**](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ur800-hang-quoc-te-gia-tot)
+
 Thông số kỹ thuật của micro không không dây shure UGX8:
 - Phạm vi: lên đến 600 feet (200 mét),
 - Tần số sóng mang:   UHF 610MHz – 660MHz,
