@@ -24,6 +24,9 @@ Thông số kỹ thuật của micro không không dây shure UGX8:
 - Nguồn cung cấp: 210V AC adapter.
 Xem thêm sản phẩm khác: [**loa sub karaoke**](http://loanhapkhau.net/danh-muc/loa-sub-karaoke)
 Mọi thông tin chi tiết về micro không dây shure UGX9, shure UGX8 , Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
+
 LOA NHẬP KHẨU
+
 Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội
+
 Điện thoại : 0932 918 555 - 0949 355 866
