@@ -19,6 +19,7 @@ Bước 5: Lắp pin vào mic và thử tần số giữa mic và đầu thu đ�
 - Lắp pin vào micro bước này cũng khá đơn giản nhưng các bạn nên lưu ý, khi lắp pin xong thử từng mic một, tránh trường hợp nhầm lẫn. từ đấy có thể điều chỉnh từng mic hát sao cho phù hợp.
 Xem thêm: [micro shure U830](http://loanhapkhau.net/san-pham/micro-khong-day-shure-u830-hang-nhap-khau-gia-tot)
 Mọi thông tin chi tiết về micro không dây shure , Quý khách vui lòng liên hệ vào số Hotline: 0932 918 555 để được tư vấn miễn phí
+
 LOA NHẬP KHẨU
 Địa Chỉ: Số 87 Đường Nguyễn Xiển - Quận Thanh Xuân - TP. Hà Nội
 Điện thoại : 0932 918 555 - 0949 355 866
