@@ -1,9 +1,7 @@
 [micro shure U820](loanhapkhau.net/san-pham/micro-khong-day-shure-u820-gia-re-bao-hanh-3-nam)
 Micro không dây SHURE U820 là dòng micro chất lượng cao trên thị trường hiện nay.
-Micro shure U820 luôn cho âm thanh dày và mạnh tiếng, SHURE U820 sản xuất cho ca hát chuyên nghiệp có tiếng MID sáng, hát nhẹ.
-Tần số sóng ổn định tương ứng vùng miền và quốc gia.
-đây là Micro thuộc dòng cao cấp, sở hữu tính năng vượt trội cho tiếng hát trong, và tiếng bass dày, cộng thêm hút âm cực tốt, khả năng lọc nhiễu và chống hú tối đa.
-sự ổn định chất lượng của SHURE U820 Không dây bộ 2 mic làm cho SHURE UGX8 nổi tiếng trên thị trường Karaoke.
+Micro shure U820 luôn cho âm thanh dày và mạnh tiếng, SHURE U820 sản xuất cho ca hát chuyên nghiệp có tiếng MID sáng, hát nhẹ.Tần số sóng ổn định tương ứng vùng miền và quốc gia.
+đây là Micro thuộc dòng cao cấp, sở hữu tính năng vượt trội cho tiếng hát trong, và tiếng bass dày, cộng thêm hút âm cực tốt, khả năng lọc nhiễu và chống hú tối đa.sự ổn định chất lượng của SHURE U820 Không dây bộ 2 mic làm cho SHURE UGX8 nổi tiếng trên thị trường Karaoke.
 ----------------------------------------
 [micro shure U830](loanhapkhau.net/san-pham/micro-khong-day-shure-u830-hang-nhap-khau-gia-tot)
 Là dòng micro được thiết kế đầu micro chuyên dụng cho Karaoke và Vocal. Đáp ứng được tiêu chuẩn cao về chất lượng âm thanh và nhu cầu đòi hỏi của khách hàng về loại sản phẩm chuyên nghiệp khi sử dụng trong gia đình. 96 tần số Sản phẩm dễ sử dụng và không kén dàn âm thanh. Khả năng giảm hú của hệ thống âm thanh tốt. Phủ sóng được 100m. Chuyên dùng cho karaoke chuyên nghiệp, hội trường, giảng dạy…
