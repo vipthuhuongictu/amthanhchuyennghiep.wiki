@@ -14,7 +14,9 @@ Micro không dây thông dụng tại các điểm dịch vụ Karaoke cao cấp
 - Phạm vi: lên đến 100 mét (ở môi trường chuẩn)
 - Đầu thu màu đen tuyền với 2 màn hình led hiển thị
 - 2 tay mic hợp kim chắc chắc và bền bỉ, sơn tĩnh điện trắng ngọc trai
+
 >>> [micro khong day shure U820](http://loanhapkhau.net/san-pham/micro-khong-day-shure-u820-gia-re-bao-hanh-3-nam)
+
 Thông số kỹ thuật của micro không dây shure UGX8:
 Ø Tần số sóng mang: UHF 740MHz – 790MHz
 Ø Ổn định tần số: ± 0.005%
@@ -26,7 +28,9 @@ Thông số kỹ thuật của micro không dây shure UGX8:
 Ø Tuổi thọ pin: 8 giờ (pin AA)
 Ø Độ lệch: ± 20KHz
 Ø Nguồn cung cấp: 220V AC adapterPhụ kiện bao gồm:
+
 >>> [micro khong day shure U830](http://loanhapkhau.net/san-pham/micro-khong-day-shure-u830-hang-nhap-khau-gia-tot)
+
 Phụ kiện đi kèm
 + 04 Pin AA (sử dụng để Test máy).
 + 02 Vòng chống lăn.
