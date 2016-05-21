@@ -1,5 +1,7 @@
 [micro shure U820](http://loanhapkhau.net/san-pham/micro-khong-day-shure-u820-gia-re-bao-hanh-3-nam) là dòng micro bình dân, micro karaoke không dây Shure U820 cho âm thanh trong sáng,thoát âm 1 cách mạnh mẽ,với sóng cao tầng luôn đảm bảo tín hiệu tốt nhất,dòng micro chống hú tốt,không kén dàn âm thanh, valy chuyên nghiệp với thiết kế sang trọng,là sự lựa chọn hàng đầu cho hệ thống Karaoke,hát với nhau,event...
+
 Đặc điểm chính của [micro shure U830](http://loanhapkhau.net/san-pham/micro-khong-day-shure-u830-hang-nhap-khau-gia-tot), U820:
+
 Gồm 2 Mic với sóng UHF dành cho ca hát chuyên nghiệp.
 Shure U820 ra đời với những cải tiến nổi trội hơn so với các sản phẩm trước kia ở phần thiết kế hấp dẫn với hộp đựng sang trọng và chất lượng âm thanh cải thiện rất tốt.
 Nếu như Micro trước kia rất kén Ampli thì Shure U820 cho ra chất tiếng mượt mà nhưng lại khá dễ chịu với nhiều hệ thống âm thanh.
@@ -10,8 +12,11 @@ Sóng UHF mạnh mẽ giúp cho người sử dụng hoàn toàn thoải mái, g
 Hướng đến những người tiêu dùng cao cấp, Shure U820 còn được yêu thích bởi thiết kế đẹp, bộ thu sóng với màn hình LCD hiển thị tần số sóng và các thông tin cấn thiết.
 Hai Micro được thiết kế đẹp và chắc chắn, khác hẳn với những Mic rẻ tiền.
 Hút âm mạnh có thể đạt từ 20-40cm khoản cách từ miệng người hát không kén dàn máy Karaoke nào
+
 Xem thêm: [micro shure UR12D](http://loanhapkhau.net/san-pham/micro-khong-day-shure-ur12d-cong-nghe-am-thanh-han-quoc)
+
 Thông số kỹ thuật của micro karaoke không dây Shure U820:
+
 Sóng cố định UHF
 Phạm vi bước sóng: 640Hz-800Hz
 Tỷ lệ tạp âm: 0.5%
