@@ -23,6 +23,7 @@ Tỷ lệ tạp âm: 0.5%
 Pin AA+
 Cổng Balance và Volume control cho mỗi Microphone
 Trọng lượng 1.9kg
+
 Loa Nhập Khẩu
 Số 17 Nguyễn Xiển - Thanh Xuân – Hà Nội
 Điện thoại: 0932 918 555 – 0949 355 866
