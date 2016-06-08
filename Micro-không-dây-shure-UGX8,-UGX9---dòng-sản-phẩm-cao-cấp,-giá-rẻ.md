@@ -22,6 +22,7 @@ Thông số kỹ thuật cơ bản:
 - Tuổi thọ pin:   8 giờ (pin AA)
 - Nguồn cung cấp: 210V AC adapter
 Xem thêm: [micro không dây shure U830](http://me.zing.vn/forum/zingme/thread/micro-khong-day-shure-u830-u820-gia-soc-nhat-vinh-bac-bo.58691)
+
 Loa Nhập Khẩu
 Số 17 Nguyễn Xiển - Thanh Xuân – Hà Nội
 Điện thoại: 0932 918 555 – 0949 355 866
